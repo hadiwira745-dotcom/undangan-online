@@ -1,0 +1,32 @@
+# File konfigurasi & rahasia
+.env
+.env.local
+*.key
+*.pem
+
+# Sistem Operasi (Windows & macOS)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor & IDE (VS Code)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Log & Cache
+*.log
+npm-debug.log*
+.cache/
+
+# Dependency (jika suatu saat memakai Node.js)
+node_modules/
+
+# File uji coba lokal (opsional, hapus baris di bawah jika test.html ingin ikut di-upload)
+test.html

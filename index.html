@@ -6,132 +6,11 @@
     <title>The Wedding of Wira & Aulia</title>
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
     <link rel="apple-touch-icon" href="assets/images/favicon.png">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Google Fonts: Pinyon Script, Great Vibes & Cormorant Garamond -->
+    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-    <!-- Konfigurasi Warna & Font Kustom Tailwind -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        ivory: '#FAF7F2',
-                        ivoryDark: '#F2ECE1',
-                        maroon: '#9B2C2C',
-                        maroonDark: '#7C2020',
-                        mauve: '#C8B6B2',
-                        mauveLight: '#E3D7D4',
-                        ink: '#4A3B39'
-                    },
-                    fontFamily: {
-                        script: ['"Pinyon Script"', '"Great Vibes"', 'cursive'],
-                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
-                    },
-                    animation: {
-                        'float-slow': 'float 6s ease-in-out infinite',
-                        'twinkle': 'twinkle 3s ease-in-out infinite',
-                        'spin-slow': 'spin 8s linear infinite',
-                        'fade-up': 'fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards'
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0px)' },
-                            '50%': { transform: 'translateY(-6px)' }
-                        },
-                        twinkle: {
-                            '0%, 100%': { opacity: '0.45', transform: 'scale(0.92)' },
-                            '50%': { opacity: '1', transform: 'scale(1.08)' }
-                        },
-                        fadeUp: {
-                            '0%': { opacity: '0', transform: 'translateY(24px)' },
-                            '100%': { opacity: '1', transform: 'translateY(0)' }
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        /* Tekstur Kertas Klasik Halus */
-        .paper-texture {
-            background-color: #FAF7F2;
-            background-image: 
-                radial-gradient(rgba(200, 182, 178, 0.16) 1px, transparent 0),
-                radial-gradient(rgba(155, 44, 44, 0.04) 1px, transparent 0);
-            background-size: 28px 28px;
-            background-position: 0 0, 14px 14px;
-        }
-
-        /* Bingkai Foto Bergaya Klasik Scalloped / Stamp Vintage */
-        .vintage-photo-frame {
-            position: relative;
-            padding: 10px;
-            background: #FFFFFF;
-            border: 1.5px solid #C8B6B2;
-            box-shadow: 0 10px 25px -5px rgba(155, 44, 44, 0.12), 0 4px 10px -2px rgba(74, 59, 57, 0.06);
-            border-radius: 110px 110px 18px 18px;
-        }
-
-        .vintage-photo-frame::after {
-            content: '';
-            position: absolute;
-            inset: 5px;
-            border: 1px dashed rgba(155, 44, 44, 0.35);
-            border-radius: 105px 105px 14px 14px;
-            pointer-events: none;
-        }
-
-        /* Filter Hitam Putih Klasik Hangat (Sepia-Grayscale Vintage) */
-        .vintage-bw {
-            filter: grayscale(100%) contrast(1.08) brightness(1.02) sepia(12%);
-            transition: filter 0.6s ease, transform 0.6s ease;
-        }
-
-        .vintage-bw:hover {
-            filter: grayscale(35%) contrast(1.05) sepia(15%);
-        }
-
-        /* Scrollbar Halus untuk Kontainer Mobile */
-        .no-scrollbar::-webkit-scrollbar {
-            width: 4px;
-        }
-        .no-scrollbar::-webkit-scrollbar-track {
-            background: #FAF7F2;
-        }
-        .no-scrollbar::-webkit-scrollbar-thumb {
-            background: #C8B6B2;
-            border-radius: 9999px;
-        }
-
-        /* Transisi Pembukaan Sampul */
-        #cover-screen {
-            transition: transform 0.95s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.8s ease;
-        }
-        #cover-screen.opened {
-            transform: translateY(-100%);
-            opacity: 0;
-            pointer-events: none;
-        }
-
-        /* Animasi Reveal saat Scroll */
-        .reveal-item {
-            opacity: 0;
-            transform: translateY(20px);
-            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-        }
-        .reveal-item.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    </style>
+    
 </head>
 <body class="bg-[#F3EFE8] text-ink font-serif antialiased selection:bg-maroon selection:text-ivory overflow-x-hidden">
 
@@ -582,9 +461,8 @@
                 </form>
 
                 <!-- Daftar Ucapan Tamu -->
-                <div id="wishes-list" class="space-y-3 max-h-72 overflow-y-auto no-scrollbar pr-1">
-            </section>
-
+                <div id="wishes-list" class="space-y-3 max-h-72 overflow-y-auto no-scrollbar pr-1"></div>
+                </section>
             <!-- FOOTER PENUTUP -->
             <footer class="pt-8 pb-6 px-6 text-center border-t border-mauve/40">
                 <p class="font-serif italic text-sm text-ink/80 mb-3">
@@ -604,7 +482,6 @@
 
                 <div class="pt-2 border-t border-mauve/30">
                     <p class="font-script text-xl text-maroon">Classic</p>
-                    <p class="font-sans text-[10px] tracking-[0.25em] uppercase text-ink/60">SERIES • JANJI SEJATI</p>
                 </div>
             </footer>
         </main>
@@ -721,32 +598,80 @@
             updateCountdown();
             setInterval(updateCountdown, 1000);
 
-            // 5. Form Buku Tamu & Ucapan Interaktif
-            const rsvpForm = document.getElementById('rsvp-form');
-            const wishesList = document.getElementById('wishes-list');
+            // 5. Form Buku Tamu & Ucapan Interaktif (Google Apps Script)
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyQqBrYnW4Nc9RD2vWsrO1ht5juN9Xw7nm99DvcU_csjVdkim70T2t-l0RAfgjkwpr0/exec'; // berakhiran /exec
+const rsvpForm = document.getElementById('rsvp-form');
+const wishesList = document.getElementById('wishes-list');
 
-            rsvpForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-                const name = document.getElementById('sender-name').value.trim();
-                const status = document.getElementById('attendance-status').value;
-                const message = document.getElementById('sender-message').value.trim();
+function renderWishCard(item) {
+    const wishCard = document.createElement('div');
+    wishCard.className = 'bg-white border border-maroon/40 rounded-xl p-4 animate-fade-up';
+    wishCard.innerHTML = `
+        <div class="flex items-center justify-between mb-1">
+            <h4 class="font-serif font-bold text-sm text-maroon">${escapeHTML(item.name)}</h4>
+            <span class="text-[10px] font-sans px-2 py-0.5 rounded-full bg-maroon/10 text-maroon">${escapeHTML(item.status)}</span>
+        </div>
+        <p class="font-serif text-sm text-ink/85 leading-snug">${escapeHTML(item.message)}</p>
+    `;
+    return wishCard;
+}
 
-                if (!name || !message) return;
+async function loadWishes() {
+    if (!APPS_SCRIPT_URL || APPS_SCRIPT_URL.includes('PASTE_URL')) return;
+    try {
+        const res = await fetch(APPS_SCRIPT_URL);
+        const result = await res.json();
+        wishesList.innerHTML = '';
 
-                const wishCard = document.createElement('div');
-                wishCard.className = 'bg-white border border-maroon/40 rounded-xl p-4 animate-fade-up';
-                wishCard.innerHTML = `
-                    <div class="flex items-center justify-between mb-1">
-                        <h4 class="font-serif font-bold text-sm text-maroon">${escapeHTML(name)}</h4>
-                        <span class="text-[10px] font-sans px-2 py-0.5 rounded-full bg-maroon/10 text-maroon">${escapeHTML(status)}</span>
-                    </div>
-                    <p class="font-serif text-sm text-ink/85 leading-snug">${escapeHTML(message)}</p>
-                `;
+        if (result.ok && result.data.length > 0) {
+            result.data.forEach(item => wishesList.appendChild(renderWishCard(item)));
+        } else {
+            wishesList.innerHTML = '<p class="text-center font-serif italic text-xs text-ink/60 py-4">Belum ada ucapan. Jadilah yang pertama!</p>';
+        }
+    } catch (err) {
+        wishesList.innerHTML = '<p class="text-center font-serif italic text-xs text-maroon/70 py-4">Gagal memuat ucapan.</p>';
+    }
+}
 
-                wishesList.prepend(wishCard);
-                document.getElementById('sender-message').value = '';
-                showToast('Terima kasih! Ucapan Anda telah ditambahkan.');
-            });
+loadWishes();
+
+rsvpForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const name = document.getElementById('sender-name').value.trim();
+    const status = document.getElementById('attendance-status').value;
+    const message = document.getElementById('sender-message').value.trim();
+    const submitBtn = rsvpForm.querySelector('button[type="submit"]');
+
+    if (!name || !message) return;
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Mengirim...';
+
+    try {
+        const formData = new URLSearchParams({ name, status, message });
+        const res = await fetch(APPS_SCRIPT_URL, {
+            method: 'POST',
+            body: formData
+        });
+        const result = await res.json();
+
+        if (result.ok) {
+            const emptyMsg = wishesList.querySelector('p.italic');
+            if (emptyMsg) emptyMsg.remove();
+
+            wishesList.prepend(renderWishCard({ name, status, message }));
+            document.getElementById('sender-message').value = '';
+            showToast('Terima kasih! Ucapan Anda telah tersimpan.');
+        } else {
+            showToast(result.error || 'Gagal menyimpan ucapan.');
+        }
+    } catch (err) {
+        showToast('Koneksi bermasalah. Coba lagi.');
+    } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Kirim Ucapan';
+    }
+});
 
             // 6. Scroll Reveal Observer
             function triggerReveal() {

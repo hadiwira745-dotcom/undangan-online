@@ -30,3 +30,4 @@ node_modules/
 
 # File uji coba lokal (opsional, hapus baris di bawah jika test.html ingin ikut di-upload)
 test.html
+package.json

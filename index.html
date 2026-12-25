@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Wedding of Wira & Aulia — Classic Series</title>
+    <title>The Wedding of Wira & Aulia</title>
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/favicon.png">
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -617,16 +619,16 @@
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             // 1. Kustomisasi Nama Tamu dari Parameter URL (?to=Nama+Tamu)
-            const urlParams = new URLSearchParams(window.location.search);
-            const guestParam = urlParams.get('to') || urlParams.get('tamu');
-            const guestDisplay = document.getElementById('guest-name-display');
-            const senderNameInput = document.getElementById('sender-name');
+                const urlParams = new URLSearchParams(window.location.search);
+                const guestParam = urlParams.get('to') || urlParams.get('tamu');
+                const guestDisplay = document.getElementById('guest-name');
+                const senderNameInput = document.getElementById('sender-name');
 
-            if (guestParam && guestParam.trim() !== '') {
-                const cleanName = guestParam.trim();
-                guestDisplay.textContent = cleanName;
-                if (senderNameInput) senderNameInput.value = cleanName;
-            }
+                if (guestParam && guestParam.trim() !== '') {
+                    const cleanName = guestParam.trim();
+                    if (guestDisplay) guestDisplay.textContent = cleanName;
+                    if (senderNameInput) senderNameInput.value = cleanName;
+                }
 
             // 2. Kontrol Audio Lokal (assets/audio/music.mp3)
             const bgMusic = document.getElementById('bg-music');
@@ -798,11 +800,6 @@
                 '"': '&quot;'
             }[tag]));
         }
-    const urlParams = new URLSearchParams(window.location.search);
-  const guestName = urlParams.get('to');
-  if (guestName) {
-    document.getElementById('guest-name').textContent = guestName;
-  }
     </script>
 </body>
 </html>
